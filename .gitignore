@@ -1,0 +1,23 @@
+# Research and model data (keep local)
+/data/
+/research/
+/artifacts/
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.zip
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+# Node
+node_modules/
+.next/
+coverage/
+# Secrets and local config
+.env
+.env.*
+!.env.example
